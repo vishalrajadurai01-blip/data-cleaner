@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Data Cleaner</title>
+<style>body{font:1.05rem/1.6 system-ui,sans-serif;max-width:52rem;margin:auto;padding:1.5rem;background:#f5f7fb;color:#14213d}h1{font-size:3rem;margin:0;border-bottom:.4rem solid #ffb000}label{display:block;margin:.7rem 0}button{font:inherit;padding:.5rem 1rem;background:#2747d4;color:#fff;border:0;cursor:pointer}button:disabled{background:#8a93a8}div{overflow-x:auto}table{border-collapse:collapse;background:#fff}td,th{border:1px solid #ccd3e3;padding:.3rem .8rem;text-align:left}</style></head><body>
+<h1>Data Cleaner</h1><p>Clean a messy CSV file. Your file stays on your computer.</p>
+<label>CSV file <input id="file" type="file" accept=".csv"></label><button id="sample">Try sample data</button>
+<label><input id="trim" type="checkbox" checked> Remove extra spaces</label>
+<label><input id="dedupe" type="checkbox" checked> Remove duplicate rows</label>
+<label>Fill empty cells with <input id="fill" placeholder="for example NA"></label>
+<p id="status" role="status"></p><div><table id="out"></table></div><p><button id="save" disabled>Download cleaned CSV</button></p>
+<script src="app.js"></script></body></html>
